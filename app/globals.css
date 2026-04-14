@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Snell Roundhand Custom";
+  src: url("/fonts/Snell-Roundhand-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Snell Roundhand Custom";
+  src: url("/fonts/Snell-Roundhand-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #021071;
+  --secondary: #F6D5BA;
+  --highlight: #DCE6E7;
+  --ink: #0A1637;
+  --muted: #61708f;
+  --surface: #f7f8fb;
+  --script-font: "Snell Roundhand", "Apple Chancery", "URW Chancery L", cursive;
+  --logo-font: "Snell Roundhand Custom", "Snell Roundhand", "Apple Chancery", "URW Chancery L", cursive;
+  --serif-font: "Iowan Old Style", "Baskerville", "Times New Roman", serif;
+  --sans-font: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top, rgba(246,213,186,.14), transparent 22%),
+    linear-gradient(180deg, #f6f8fc 0%, #edf1f7 100%);
+  font-family: var(--sans-font);
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+button, input, select, textarea { font: inherit; }
+
+.font-script { font-family: var(--script-font); }
+.font-logo { font-family: var(--logo-font); }
+.font-display { font-family: var(--serif-font); }
+
+.glass {
+  background: rgba(255,255,255,.72);
+  backdrop-filter: blur(18px);
+}
+
+.night-panel {
+  background:
+    radial-gradient(circle at top, rgba(246,213,186,.18), transparent 24%),
+    linear-gradient(180deg, rgba(2,16,113,.98) 0%, rgba(5,18,57,.98) 100%);
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 md:px-6;
+}
+
+.gold-line {
+  background: linear-gradient(90deg, transparent, rgba(246,213,186,.92), transparent);
+  height: 1px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.product-shadow {
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,.45),
+    0 10px 35px rgba(5,18,57,.08);
+}
+
+.hero-orb {
+  position: absolute;
+  filter: blur(70px);
+  opacity: .5;
+  pointer-events: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #7b86a1;
+}
